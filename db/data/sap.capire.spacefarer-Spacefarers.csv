@@ -1,0 +1,12 @@
+ID,firstName,lastName,stardust,nav_skill,origin,suit_color,position_ID,department_ID
+SF001,Emily,Johnson,189,Beginner,Andar Prime,Blue,P001,D005
+SF002,James,Smith,230,Advanced,Delta Vega,Red,P002,D005
+SF003,Olivia,Brown,205,Intermediate,Orbit Station K-9,Green,P003,D005
+SF004,William,Jones,212,Advanced,Sylaris Belt,Brown,P004,D007
+SF005,Ava,Miller,198,Beginner,Nebulon Outpost,Teal,P005,D004
+SF006,Benjamin,Davis,223,Intermediate,Helion Drift,Orange,P006,D003
+SF007,Sophia,Wilson,209,Advanced,Zephyria Core,Purple,P007,D006
+SF008,Henry,Moore,193,Beginner,Cryo-Moon Eltar,Yellow,P008,D008
+SF009,Grace,Taylor,221,Intermediate,Zephyria Core,Blue,P009,D008
+SF010,Chloe,Anderson,215,Advanced,Cryo-Moon Eltar,Red,P010,D009
+SF011,Lucas,Martin,198,Beginner,Cryo-Moon Eltar,White,P010,D009

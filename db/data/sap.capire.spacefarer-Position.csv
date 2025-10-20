@@ -1,0 +1,11 @@
+ID,title,employee_ID,department_ID
+P001,Starship Pilot,SF001,D005
+P002,Shuttle Pilot,SF002,D005
+P003,Cargo Freighter Pilot,SF003,D005
+P004,Reconnaissance Pilot,SF004,D007
+P005,Fighter Squadron Leader,SF005,D004
+P006,Astrogation Officer,SF006,D003
+P007,Quantum Mechanic,SF007,D006
+P008,Terraforming Engineer,SF008,D008
+P009,Alien Linguist,SF009,D008
+P010,Cryosleep Technician,SF010,D009
